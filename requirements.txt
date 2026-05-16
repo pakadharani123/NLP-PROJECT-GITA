@@ -1,0 +1,14 @@
+PyPDF2
+sentence-transformers
+faiss-cpu
+numpy
+google-genai
+streamlit
+pandas
+matplotlib
+seaborn
+scikit-learn
+streamlit-mic-recorder
+python-dotenv
+pymongo
+bcrypt
